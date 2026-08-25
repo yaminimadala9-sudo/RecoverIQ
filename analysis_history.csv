@@ -1,0 +1,3 @@
+timestamp,age,recovery_days,activity_level,sleep_hours,stress_level,risk,confidence,recovery_score
+25-08-2026 20:10:04,25,14,70,7,30,Low Recovery Risk,100.0,75.25
+25-08-2026 20:11:08,25,14,70,7,30,Low Recovery Risk,100.0,75.25
